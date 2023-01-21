@@ -9,7 +9,7 @@ Fable only uses GitHub.
 
 
 The core team works here directly. All changes and
-plans are public here from the start. You can take _part_ in any of _part_ of
+plans are public here from the start. You can take _part_ in any _part_ of
 the process.
 
 To contribute, you will need knowledge of Git. if you are not familiar with version management software, [it might be a good idea to go experiment with it on your own first](https://docs.github.com/en/get-started/quickstart) and come back here once you have some basic knowledge of branches and commits.
