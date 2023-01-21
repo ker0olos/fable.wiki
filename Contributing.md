@@ -65,10 +65,7 @@ requests even if they are missing things, but help us by keeping pull requests
 consistent by following the guidelines above, and answering any questions left
 by us.
 
-[^1]: Staring a repo is like voting for a bot on top.gg, and liking a post on
-Twitter or Facebook, helps get us a spot on some treading pages.
-
-[^2]: A _good first issue_ is a term that refers to beginner-friendly
+[^1]: A _good first issue_ is a term that refers to beginner-friendly
 issues/features that can help new people who are unfamiliar with open-source
 make their first contributions.
 
