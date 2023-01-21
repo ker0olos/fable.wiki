@@ -1,5 +1,3 @@
-# Contributing
-
 If you're interested in joining the community and helping make a better Fable, here
 are ways to start:
 
@@ -21,7 +19,7 @@ discuss all things Fable-related. You can also be of great help by helping other
 users in the [#help-and-questions](https://discord.gg/H69RVBxeYY) channel. Or
 you can just chill and share memes on [#memes](https://discord.gg/Rb3RaAsGMh)
 
-## Development
+## Contributing
 
 Fable uses GitHub. The core team will be working directly here. All changes and
 plans will be public from the beginning. You can take _part_ in any of _part_ of
