@@ -1,18 +1,18 @@
 If you're interested in joining the community and helping us make a better Fable, there are two ways to go:
 
-- ~~Improving the builtin packs~~ (The guide for that is not available yet)
 - [Contributing with code](#contributing-with-code)
+- Improving the builtin packs
+  - There's no guide for that since we're still streamlining tools to make pack management easier,
+    the only way to edit packs right now is to edit the JSON files directly at `/packs`
 
 ## Contributing with Code
 
 > We have the [#discussions](https://discord.gg/Nc6MHtmxmh) channel in our discord, where you can
-discuss things related to development. We also have the [#help-and-questions](https://discord.gg/H69RVBxeYY) channel, where you can ask any questions you have about contributing.
+discuss things related to development. We also have the [#help-and-questions](https://discord.gg/H69RVBxeYY) channel, where you can ask any questions you have about contributing
 
 ### Installing Deno
 
-Fable is built with [Deno](https://deno.land), it's a replacement for the more widely known NodeJS. Deno offers native dependency management (doesn't require npm or yarn). It comes with its own linter, test runner, and support typescript out-of-the-box.
-
-We find working with Deno is a much better experience than Node.
+Fable is built with [Deno](https://deno.land), it's a replacement for the more widely known NodeJS. Deno offers native dependency management (doesn't require npm or yarn). It comes with its own linter and test runner, and also supports Typescript and JSX out-of-the-box.
 
 If you don't have Deno installed, follow <https://github.com/denoland/deno_install>
 
@@ -39,48 +39,46 @@ console.log(multiply(6, 9));
 
 ### Fork this repo
 
-Clicking the fork button on the top-right will clone the repository to your own account. From there you can clone it to your machine.
+Clicking the fork button on the top right will clone the repository to your own account. From there you can clone it to your machine.
 
 ### Setup environment
 
-Create a copy of `.env.example` file and rename the copy to `.env` For development you only need to fill `DEV_ID` and `DEV_PUBLIC_KEY` parameters right now.
+Create a copy of `.env.example` file and rename the copy to `.env` For development you only need to fill in `DEV_ID`, `DEV_PUBLIC_KEY` and "BOT_TOKEN" parameters right now. Those are required to run your own discord bot.  
 
-Those are required to run your own discord bot.  
-
-Go to <https://discord.com/developers/applications>, create a new application.
+Go to <https://discord.com/developers/applications>, and create a new application.
 
 ![image](https://user-images.githubusercontent.com/52022280/213862477-28da4498-6bdd-4b56-a116-8ad04d177767.png)
 
-Copy "APPLICATION ID" to "DEV_ID" **and** "APP_ID"  
-Copy "PUBLIC KEY" to "DEV_PUBLIC_KEY"
+- Copy "APPLICATION ID" to "DEV_ID"
+- Copy "PUBLIC KEY" to "DEV_PUBLIC_KEY"
 
 ![image](https://user-images.githubusercontent.com/52022280/213862634-65d22a57-e556-4fc8-b8d6-8abf45a532b1.png)
 
-You also will need the "TOKEN", Copy it to "BOT_TOKEN"
+Navigate to "Bot" from the website's sidebar, and find "TOKEN", Copy it to "BOT_TOKEN"
 
-Now one last thing you need to run Fable locally is a Discord Server ID. YOu can get that by enabling "Developer Mode" in Your Discord Client.
+One more last thing you need is a Discord Server ID. You can get that by enabling "Developer Mode" in your Discord client.
 
-It's available in the "Advanced" section
+It's available in the "Advanced" section of the settings.
 
 ![image](https://user-images.githubusercontent.com/52022280/213862953-7108c3c9-bf37-408a-b923-f840fc5c32f1.png)
 
-Then go to your sever, and right-click the name, a new button called "Copy ID" will appear.
+Then go to your server, and right-click the name, a new button called "Copy ID" will appear in the context menu.
 
 ![image](https://user-images.githubusercontent.com/52022280/213863043-57408ed3-a533-4430-9dfd-bd77a0bcf322.png)
 
-"Copy ID" to "GUILD_ID"
+"Copy ID" to "GUILD_ID" in `.env`
 
-### Invite your bot to your sever
+### Invite the bot to your server
 
 `https://discord.com/api/oauth2/authorize?client_id=APPLICATION_ID&scope=applications.commands`
 
-Replace "APPLICATION_ID" with your own app id that copied in the previous step. Then navigate to the url, invite it to the server that you copied the ID of.
+Replace "APPLICATION_ID" with your own app id that was copied in the previous step. Then navigate to the URL, and invite it to the server that you just copied the ID of.
 
 ### Register slash commands
 
-the `update_commands.py` file contains all the slash commands that Fable has. Every time we make any changes to our slash commands we need to rerun the `update_commands.py` script.
+the `update_commands.ts` file contains all the slash commands that Fable has. Every time we make any changes to our slash commands we need to rerun the `update_commands.ts` script.
 
-Since you just created a new bot, it has no slash commands available. Discord does not detect command automatically, you need to tell Discord what commands user can use.
+Since you just created a new bot, it has no slash commands available. Discord does not detect commands automatically, you need to tell Discord what commands users can use.
 
 ```bash
 deno run --allow-read --allow-env --allow-net update_commands.ts
@@ -114,17 +112,17 @@ When using a localhost.run, your URL will look like this:
 
 ![image](https://user-images.githubusercontent.com/52022280/213873782-97665019-a541-44ce-bb9c-e08b7fcd20bb.png)
 
-Copy it, and go back to the discord portal, under your app id, you can see "INTERACTIONS ENDPOINT URL", that where you need to paste your URL and add `/dev` to the end.
+Copy it, and go back to the discord portal, under your app id, you can see "INTERACTIONS ENDPOINT URL", that is where you need to paste your URL and add `/dev` to the end.
 
 ![image](https://user-images.githubusercontent.com/52022280/213873870-59dba3b1-dd4f-4650-8551-b5ff0d3146dd.png)
 
-Click "Save Changes", and you are done. you bot should be ready, running. Test it in your server, And if you have any troubles, shot us a message in [discord][discord].
+Click "Save Changes", and you are done. your bot should be ready and running. Test it on your server, And if you have any troubles, shot us a message in [discord][discord].
 
 ### What's next?
 
 You can work on your own ideas, create your own features, fix any bugs you found, or find an issue labeled [Good First Issue][good-first-issue][^1] and start contributing to the code.
 
-Push any changes you make to your fork of Fable. And when done you need to open a "Pull Request" in our original repository.
+Push any changes you make to your fork of Fable. And when you're done, you need to open a "Pull Request" in our original repository.
 
 ### Pull Requests
 
