@@ -43,14 +43,14 @@ Clicking the fork button on the top right will clone the repository to your own 
 
 ### Setup environment
 
-Create a copy of `.env.example` file and rename the copy to `.env` For development you only need to fill in `DEV_ID`, `DEV_PUBLIC_KEY` and "BOT_TOKEN" parameters right now. Those are required to run your own discord bot.  
+Create a copy of `.env.example` file and rename the copy to `.env` For development you only need to fill in `APP_ID`, `PUBLIC_KEY` and "BOT_TOKEN" parameters right now. Those are required to run your own discord bot.  
 
 Go to <https://discord.com/developers/applications>, and create a new application.
 
 ![image](https://user-images.githubusercontent.com/52022280/213862477-28da4498-6bdd-4b56-a116-8ad04d177767.png)
 
-- Copy "APPLICATION ID" to "DEV_ID"
-- Copy "PUBLIC KEY" to "DEV_PUBLIC_KEY"
+- Copy "APPLICATION ID" to "APP_ID"
+- Copy "PUBLIC KEY" to "PUBLIC_KEY"
 
 ![image](https://user-images.githubusercontent.com/52022280/213862634-65d22a57-e556-4fc8-b8d6-8abf45a532b1.png)
 
