@@ -112,7 +112,7 @@ When using a localhost.run, your URL will look like this:
 
 ![image](https://user-images.githubusercontent.com/52022280/213873782-97665019-a541-44ce-bb9c-e08b7fcd20bb.png)
 
-Copy it, and go back to the discord portal, under your app id, you can see "INTERACTIONS ENDPOINT URL", that is where you need to paste your URL and add `/dev` to the end.
+Copy it, and go back to the discord portal, under your app id, you can see "INTERACTIONS ENDPOINT URL", that is where you need to paste your URL.
 
 ![image](https://user-images.githubusercontent.com/52022280/213873870-59dba3b1-dd4f-4650-8551-b5ff0d3146dd.png)
 
