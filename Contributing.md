@@ -43,7 +43,11 @@ Clicking the fork button on the top right will clone the repository to your own 
 
 ### Setup environment
 
-Create a copy of `.env.example` file and rename the copy to `.env` For development you only need to fill in `APP_ID`, `PUBLIC_KEY` and "BOT_TOKEN" parameters right now. Those are required to run your own discord bot.  
+Create a copy of `.env.example` file and rename the copy to `.env`
+
+Even for development, you need to fill in a lot of variables:
+`APP_ID`, `PUBLIC_KEY`, `GUILD_ID` and "BOT_TOKEN" are required to run the discord bot.
+`MONGO_CLUSTER`, `MONGO_ENDPOINT`, `MONGO_API_KEY`, and while those aren't required unless self-hosting, I recommend setting them in case you need to work with something related to the database.  
 
 Go to <https://discord.com/developers/applications>, and create a new application.
 
@@ -117,6 +121,10 @@ Copy it, and go back to the discord portal, under your app id, you can see "INTE
 ![image](https://user-images.githubusercontent.com/52022280/213873870-59dba3b1-dd4f-4650-8551-b5ff0d3146dd.png)
 
 Click "Save Changes", and you are done. your bot should be ready and running. Test it on your server, And if you have any troubles, shot us a message in [discord][discord].
+
+### MongoDB
+
+Follow this guild to get the mongo credentials: <https://github.com/ker0olos/mongo/wiki/Guide#how-to-get-credentials>
 
 ### What's next?
 
