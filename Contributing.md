@@ -46,8 +46,7 @@ Clicking the fork button on the top right will clone the repository to your own 
 Create a copy of `.env.example` file and rename the copy to `.env`
 
 Even for development, you need to fill in a lot of variables:
-`APP_ID`, `PUBLIC_KEY`, `GUILD_ID` and "BOT_TOKEN" are required to run the discord bot.
-`MONGO_CLUSTER`, `MONGO_ENDPOINT`, `MONGO_API_KEY`, and while those aren't required unless self-hosting, I recommend setting them in case you need to work with something related to the database.  
+`APP_ID`, `PUBLIC_KEY`, `GUILD_ID` and "BOT_TOKEN" are required to run the discord bot. `FAUNA_SECRET` and while this one is not required unless self-hosting, I recommend setting it in case you need to work with something related to the database.  
 
 Go to <https://discord.com/developers/applications>, and create a new application.
 
@@ -122,9 +121,9 @@ Copy it, and go back to the discord portal, under your app id, you can see "INTE
 
 Click "Save Changes", and you are done. your bot should be ready and running. Test it on your server, And if you have any troubles, shot us a message in [discord][discord].
 
-### MongoDB
+### Fauna
 
-Follow this guild to get the mongo credentials: <https://github.com/ker0olos/mongo/wiki/Guide#how-to-get-credentials>
+TODO
 
 ### What's next?
 
