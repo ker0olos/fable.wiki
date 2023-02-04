@@ -132,6 +132,8 @@ Click "Save Changes", and you are done. your bot should be ready and running. Te
 3. Create an access key  
   Click **[ SECURITY ]** in the left-side navigation menu. Create a new key for your database. replace "FAUNA_SECRET" with the key.
 
+_For a more detailed description of the signup and database creation steps, see the [official quick start](https://docs.fauna.com/fauna/current/learn/quick_start/quick_start)._
+
 ### What's next?
 
 You can work on your own ideas, create your own features, fix any bugs you found, or find an issue labeled [Good First Issue][good-first-issue][^1] and start contributing to the code.
