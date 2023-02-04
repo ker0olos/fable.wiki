@@ -123,7 +123,14 @@ Click "Save Changes", and you are done. your bot should be ready and running. Te
 
 ### Fauna
 
-TODO
+1. Sign up for a free account  
+  _Sign up at <https://dashboard.fauna.com/accounts/register>._
+
+2. Create a database  
+  _Click **[ NEW DATABASE ]**. Select the **Classic** region group._
+
+3. Create an access key  
+  Click **[ SECURITY ]** in the left-side navigation menu. Create a new key for your database. replace "FAUNA_SECRET" with the key.
 
 ### What's next?
 
