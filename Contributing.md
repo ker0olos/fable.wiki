@@ -117,7 +117,7 @@ When using a localhost.run, your URL will look like this:
 
 Copy it, and go back to the discord portal, under your app id, you can see "INTERACTIONS ENDPOINT URL", that is where you need to paste your URL.
 
-![image](https://user-images.githubusercontent.com/52022280/213873870-59dba3b1-dd4f-4650-8551-b5ff0d3146dd.png)
+![image](https://user-images.githubusercontent.com/52022280/216799865-5344df5c-7c13-4492-a390-ccfcde37adc3.png)
 
 Click "Save Changes", and you are done. your bot should be ready and running. Test it on your server, And if you have any troubles, shot us a message in [discord][discord].
 
