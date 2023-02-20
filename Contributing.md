@@ -134,6 +134,18 @@ Click "Save Changes", and you are done. your bot should be ready and running. Te
 
 _For a more detailed description of the signup and database creation steps, see the [official quick start](https://docs.fauna.com/fauna/current/learn/quick_start/quick_start)._
 
+You need to run `update_models.ts` anytime you make changes to the functions in `models` directory
+
+```bash
+deno run --allow-read --allow-env --allow-net update_models.ts
+```
+
+And need to run the following anytime you make changes to the `schema.gql`
+
+```bash
+fauna upload-graphql-schema models/schema.gql --secret "$FAUNA_SECRET" --mode replace
+```
+
 ### What's next?
 
 You can work on your own ideas, create your own features, fix any bugs you found, or find an issue labeled [Good First Issue][good-first-issue][^1] and start contributing to the code.
