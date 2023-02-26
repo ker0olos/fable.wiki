@@ -39,7 +39,9 @@ console.log(multiply(6, 9));
 
 ### Fork this repo
 
-Clicking the fork button on the top right will clone the repository to your own account. From there you can clone it to your machine. Don't know what are we talking about or never worked with git repos before? check the [first-contributions guide](https://github.com/firstcontributions/first-contributions).
+Clicking the fork button on the top right will clone the repository to your own account. From there you can clone it to your machine.
+
+> Don't know what are we talking about or never worked with git repos before? check the [first-contributions guide](https://github.com/firstcontributions/first-contributions).
 
 ### Setup environment
 
