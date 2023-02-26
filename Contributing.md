@@ -3,7 +3,7 @@ If you're interested in joining the community and helping us make a better Fable
 - [Contributing with code](#contributing-with-code)
 - Improving the builtin packs
   - There's no guide for that since we're still streamlining GUI-based tools to make pack management easier,
-    the only way to edit packs right now is to edit the JSON files directly at `/packs`. Here's an [example](https://github.com/fable-community/example) of editing the manifest.json file.
+    the only way to edit packs right now is to edit the JSON files directly at `/packs`. Here's an [example](https://github.com/fable-community/example) of editing creating manifest.json file.
 
 ## Contributing with Code
 
@@ -39,7 +39,7 @@ console.log(multiply(6, 9));
 
 ### Fork this repo
 
-Clicking the fork button on the top right will clone the repository to your own account. From there you can clone it to your machine.
+Clicking the fork button on the top right will clone the repository to your own account. From there you can clone it to your machine. Don't know what are we talking about or never worked with git repos before? check the [first-contributions guide](https://github.com/firstcontributions/first-contributions).
 
 ### Setup environment
 
