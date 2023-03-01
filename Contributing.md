@@ -81,9 +81,9 @@ Replace "APPLICATION_ID" with your own app id that was copied in the previous st
 
 ### Register slash commands
 
-the `update_commands.ts` file contains all the slash commands that Fable has. Every time we make any changes to our slash commands we need to rerun the `update_commands.ts` script.
+the `update_commands.ts` file contains all the slash commands that Fable has.
 
-Since you just created a new bot, it has no slash commands available. Discord does not detect commands automatically, you need to tell Discord what commands users can use.
+Since you just created a new bot, it has no slash commands available. Discord does not detect commands automatically, you need to tell discord what commands users can use. And every time you make any changes to slash commands in `update_commands.ts` you will need to re-run the script.
 
 ```bash
 deno run --allow-read --allow-env --allow-net update_commands.ts
@@ -95,7 +95,7 @@ deno run --allow-read --allow-env --allow-net update_commands.ts
 
 ### Running the bot
 
-If you try calling one of the commands above, it will fail because your bot is not running yet, you run the bot you need to call.
+If you try calling any of the commands above, it will fail because your bot is not running yet, ti run the bot you need to call.
 
 ```bash
 deno run --watch --allow-net --allow-read --allow-env ./src/interactions.ts
@@ -103,19 +103,17 @@ deno run --watch --allow-net --allow-read --allow-env ./src/interactions.ts
 
 > or `deno task start` (a shortcut to the same command, set up in `deno.json`)
 
-But this just runs the bot locally on `http://localhost:8000`, **discord can't call your local host.**
+But this just runs the bot locally on `http://localhost:8000`, **discord can't call your localhost.**
 
 You need to either open the port on your router, or the better option run a tunnel service like ngrok.
 
-We personally use <localhost.run>, but it requires you to have SSH installed
-
 ```bash
-ssh -R 80:localhost:8000 localhost.run
+ngrok http 127.0.0.1:8000
 ```
 
-When using a localhost.run, your URL will look like this:
+When using a ngrok, your URL will look like this:
 
-![image](https://user-images.githubusercontent.com/52022280/213873782-97665019-a541-44ce-bb9c-e08b7fcd20bb.png)
+`https://5c0c-102-42-234-150.eu.ngrok.io/`
 
 Copy it, and go back to the discord portal, under your app id, you can see "INTERACTIONS ENDPOINT URL", that is where you need to paste your URL.
 
@@ -164,9 +162,9 @@ be merged faster.
 
 > Github should automatically run tests on every new commit you push on your fork.
 
-The core Fable team monitors all pull requests regularly. We try finishing the pull
-requests even if they are missing things, but help us by keeping pull requests
-consistent by following the guidelines above, and answering any questions left
+The Fable team monitors all pull requests regularly. We'll try finishing pull
+requests even if they are missing things, but help us by keeping your pull requests
+tidy and consistent by following the guidelines above, and answering any questions left
 by us.
 
 [^1]: A _good first issue_ is a term that refers to beginner-friendly
