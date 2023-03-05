@@ -127,7 +127,7 @@ Click "Save Changes", and you are done. your bot should be ready and running. Te
   _Sign up at <https://dashboard.fauna.com/accounts/register>._
 
 2. Create a database  
-  _Click **[ NEW DATABASE ]**. Select the **Classic** region group._
+  _Click **[ NEW DATABASE ]**. Select the **US** region group._
 
 3. Create an access key  
   Click **[ SECURITY ]** in the left-side navigation menu. Create a new key for your database. replace "FAUNA_SECRET" with the key.
@@ -143,7 +143,7 @@ deno run --allow-read --allow-env --allow-net update_models.ts
 And need to run the following anytime you make changes to the `schema.gql`
 
 ```bash
-fauna upload-graphql-schema models/schema.gql --secret "$FAUNA_SECRET" --mode replace
+deno run --allow-read --allow-write --allow-env --allow-net update_schema.ts
 ```
 
 ### What's next?
