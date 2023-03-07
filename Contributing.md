@@ -2,8 +2,7 @@ If you're interested in joining the community and helping us make a better Fable
 
 - [Contributing with code](#contributing-with-code)
 - Improving the builtin packs
-  - There's no guide for that since we're still streamlining GUI-based tools to make pack management easier,
-    the only way to edit builtin packs right now is to edit the JSON files directly at `/packs`.
+  - Our builtin packs are like any other community pack, they use `manifest.json you can find them directly at `/packs`.
 
 ## Contributing with Code
 
