@@ -146,6 +146,8 @@ And need to run the following anytime you make changes to the `schema.gql`
 deno run --allow-read --allow-write --allow-env --allow-net update_schema.ts
 ```
 
+You should run both if you just finished creating a new database.
+
 ### What's next?
 
 You can work on your own ideas, create your own features, fix any bugs you found, or find an issue labeled [Good First Issue][good-first-issue][^1] and start contributing to the code.
