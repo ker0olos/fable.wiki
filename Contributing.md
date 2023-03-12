@@ -48,7 +48,7 @@ Clicking the fork button on the top right will clone the repository to your own 
 Create a copy of `.env.example` file and rename the copy to `.env`
 
 Even for development, you need to fill in a lot of variables:
-`APP_ID`, `PUBLIC_KEY`, `GUILD_ID` and "BOT_TOKEN" are required to run the discord bot. `FAUNA_SECRET` and while this one is not required unless self-hosting, I recommend setting it in case you need to work with something related to the database.  
+`APP_ID`, `PUBLIC_KEY`, `GUILD_ID` `BOT_TOKEN`, and `FAUNA_SECRET` are required to run the discord bot.
 
 Go to <https://discord.com/developers/applications>, and create a new application.
 
