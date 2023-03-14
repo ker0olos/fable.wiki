@@ -5,6 +5,6 @@
   - [Register Commands](https://github.com/ker0olos/fable/wiki/Contributing#register-slash-commands)
 - [Create Packs](https://github.com/fable-community/example)
 
-Documentation
+**Documentation**
 
 - [manifest.json docs](https://github.com/fable-community/docs)
