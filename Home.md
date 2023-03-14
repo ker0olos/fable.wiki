@@ -1,7 +1,8 @@
+**For information related to the gameplay, please check `/help`**. 
+This wiki is related to Fable's packs and code.
+
 > We also have the [#help-and-questions](https://discord.gg/H69RVBxeYY) channel, where you can ask any questions you have. We have the [#discussions](https://discord.gg/Nc6MHtmxmh) channel in our discord, where you can
 discuss things related to development.
-
-**For information related to the gameplay, please check `/help`**. This wiki is related to Fable's packs and code.
 
 - [Roadmap](https://github.com/ker0olos/fable/issues/20)  
 
