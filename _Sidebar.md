@@ -1,4 +1,4 @@
-For information related to the gameplay, please call /help
+For information related to the gameplay, please call `/help`
 
 - [Roadmap](https://github.com/ker0olos/fable/issues/20)  
 
