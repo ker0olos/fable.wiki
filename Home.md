@@ -14,5 +14,5 @@ discuss things related to development.
 
 **Documentation**
 
-- [Create Packs](https://github.com/fable-community/example-pack)
+- [Create Packs](https://github.com/fable-community/fable-pack-example)
 - [manifest.json](https://github.com/fable-community/docs)
