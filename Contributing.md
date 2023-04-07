@@ -95,7 +95,7 @@ deno run --allow-read --allow-env --allow-net update_commands.ts
 
 ### Running the bot
 
-If you try calling any of the commands above, it will fail because your bot is not running yet, ti run the bot you need to call.
+If you try calling any of the commands above, it will fail because your bot is not running yet, to run the bot you need to call.
 
 ```bash
 deno run --watch --allow-net --allow-read --allow-env ./src/interactions.ts
