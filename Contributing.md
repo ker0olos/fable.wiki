@@ -111,9 +111,11 @@ You need to either open the port on your router, or the better option run a tunn
 ngrok http 127.0.0.1:8000
 ```
 
-When using a ngrok, your URL will look like this:
+When using ngrok, your URL will look like this:
 
 `https://5c0c-102-42-234-150.eu.ngrok.io/`
+
+> Instead of using `deno task start` use `deno task tunnel` which is a shortcut to run both Fable and ngrok together
 
 Copy it, and go back to the discord portal, under your app id, you can see "INTERACTIONS ENDPOINT URL", that is where you need to paste your URL.
 
@@ -134,19 +136,15 @@ Click "Save Changes", and you are done. your bot should be ready and running. Te
 
 _For a more detailed description of the signup and database creation steps, see the [official quick start](https://docs.fauna.com/fauna/current/learn/quick_start/quick_start)._
 
-You need to run `update_models.ts` anytime you make changes to the functions in `models` directory
+You need to run `update_models.ts` anytime you make changes to the functions in `models` directory, and need to run the following anytime you make changes to the `schema.gql`
+
+We just always run them both
 
 ```bash
-deno run --allow-read --allow-env --allow-net update_models.ts
+deno run -A update_schema.ts && deno run -A update_models.ts
 ```
 
-And need to run the following anytime you make changes to the `schema.gql`
-
-```bash
-deno run --allow-read --allow-write --allow-env --allow-net update_schema.ts
-```
-
-You should run both if you just finished creating a new database.
+You should run them if you just finished creating a new database.
 
 ### What's next?
 
