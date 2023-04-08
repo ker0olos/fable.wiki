@@ -101,7 +101,7 @@ If you try calling any of the commands above, it will fail because your bot is n
 deno run --watch --allow-net --allow-read --allow-env ./src/interactions.ts
 ```
 
-> or `deno task start` (a shortcut to the same command, set up in `deno.json`)
+> or `deno task start` (a shortcut to the same command, shortcuts are defined in `deno.json`)
 
 But this just runs the bot locally on `http://localhost:8000`, **discord can't call your localhost.**
 
@@ -115,13 +115,13 @@ When using ngrok, your URL will look like this:
 
 `https://5c0c-102-42-234-150.eu.ngrok.io/`
 
-> Instead of using `deno task start` use `deno task tunnel` which is a shortcut to run both Fable and ngrok together
-
 Copy it, and go back to the discord portal, under your app id, you can see "INTERACTIONS ENDPOINT URL", that is where you need to paste your URL.
 
 ![image](https://user-images.githubusercontent.com/52022280/216799865-5344df5c-7c13-4492-a390-ccfcde37adc3.png)
 
 Click "Save Changes", and you are done. your bot should be ready and running. Test it on your server, And if you have any troubles, shot us a message in [discord][discord].
+
+> instead of using `deno task start` use `deno task tunnel` which is a shortcut to run both the bot and ngrok together
 
 ### FaunaDB
 
