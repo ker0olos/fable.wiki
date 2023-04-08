@@ -121,7 +121,7 @@ Copy it, and go back to the discord portal, under your app id, you can see "INTE
 
 Click "Save Changes", and you are done. your bot should be ready and running. Test it on your server, And if you have any troubles, shot us a message in [discord][discord].
 
-> instead of using `deno task start` use `deno task tunnel` which is a shortcut to run both the bot and ngrok together
+> instead of using `deno task start` use `deno task tunnel` which is a shortcut to run both the bot and ngrok together (linux-only)
 
 ### FaunaDB
 
