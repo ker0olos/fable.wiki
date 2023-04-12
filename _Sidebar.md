@@ -1,6 +1,6 @@
-For information related to the gameplay, please call `/help`
-
 This wiki is related to Fable's source code and packs creation
+
+For information related to the gameplay, please call `/help`
 
 - [Roadmap](https://github.com/ker0olos/fable/issues/1)  
 
