@@ -11,6 +11,7 @@ discuss things related to development.
 - [Installing Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno)
 - [Setting Up FaunaDB](https://github.com/ker0olos/fable/wiki/FaunaDB)
 - [Get Server Id](https://github.com/ker0olos/fable/wiki/Get-Server-ID)
+- [Selfhosting](https://github.com/ker0olos/fable/wiki/Selfhosting)  
 
 **Packs Documentation**
 
