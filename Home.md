@@ -17,19 +17,6 @@ discuss things related to development.
 - [Get Server Id](https://github.com/ker0olos/fable/wiki/Get-Server-ID)
 - [Self-hosting](https://github.com/ker0olos/fable/wiki/Selfhosting)  
 
-**Tech Stack**
-
-- Deno (Code)
-- FaunaDB (Database)
-- React (Demo App)
-- Ngrok (Local Development)
-- Deno Deploy (Production)
-
-> **Note** Fable uses Discord Interactions Endpoints
-> (It doesn't connect to Discord Gateway)
-
-> We don't use libraries like discord.js or any other
-
 # Getting Involved
 
 If you're interested in joining the community and helping us make a better Fable, there are two ways to go:
@@ -58,6 +45,20 @@ Run and follow
 ```sh
 ./setup.sh
 ```
+
+### Stack
+
+- Deno
+- Fauna (Database)
+- React (Demo App)
+- Ngrok (Local Development)
+- Deno Deploy (Production)
+
+We don't use libraries like discord.js or any other
+
+Fable uses Discord Interactions Endpoints (It doesn't connect to Discord using Gateway)
+
+Which might mean the code will look unfamiliar to people who are used to developing discord bots using those methods
 
 ### What's next?
 
