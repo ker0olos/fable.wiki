@@ -56,9 +56,9 @@ Run and follow
 
 We don't use libraries like discord.js or any other
 
-Fable uses Discord Interactions Endpoints (It doesn't connect to Discord using Gateway)
+We use Discord Interactions Endpoints (Meaning we don't connect to Discord using Gateway).
 
-Which might mean the code will look unfamiliar to people who are used to developing discord bots using those methods
+This all means the code will look unfamiliar to people who are used to developing discord bots using those methods.
 
 ### What's next?
 
