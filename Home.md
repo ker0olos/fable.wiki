@@ -17,6 +17,17 @@ discuss things related to development.
 - [Create Packs](https://github.com/fable-community/fable-pack-example)
 - [manifest.json](https://github.com/fable-community/docs)
 
+**Tech Stack**
+
+- Deno (Code)
+- FaunaDB (Database)
+- React (Demo App)
+- Ngrok (Local Development)
+- Deno Deploy (Production)
+
+> **Note** Fable uses Discord Interactions Endpoints
+> It doesn't connect to Discord Gateway
+
 # Getting Involved
 
 If you're interested in joining the community and helping us make a better Fable, there are two ways to go:
