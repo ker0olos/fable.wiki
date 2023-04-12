@@ -21,7 +21,7 @@ discuss things related to development.
 
 If you're interested in joining the community and helping us make a better Fable, there are two ways to go:
 
-- [Contributing with code](#contributing-with-code)
+- Contributing with code
 - Improving the builtin packs
   - Our builtin packs are like any other community pack, they use `manifest.json` you can find them directly at `/packs`
   - The `vtubers` pack is missing Hololive JP, other vtuber agencies, and independent vtubers.
