@@ -10,32 +10,9 @@ If you're interested in joining the community and helping us make a better Fable
 > We have the [#discussions](https://discord.gg/Nc6MHtmxmh) channel in our discord, where you can
 discuss things related to development. We also have the [#help-and-questions](https://discord.gg/H69RVBxeYY) channel, where you can ask any questions you have about contributing
 
-### Installing Deno
+### Getting Setup
 
-Fable is built with [Deno](https://deno.land), it's a replacement for the more widely known NodeJS. Deno offers native dependency management (doesn't require npm or yarn). It comes with its own linter and test runner, and also supports Typescript and JSX out-of-the-box.
-
-If you don't have Deno installed, follow <https://github.com/denoland/deno_install>
-
-Deno uses URLs for dependency management. For example:
-
-```ts
-// example.ts
-
-import {
-  multiply,
-} from "https://x.nest.land/ramda@0.27.0/source/index.js";
-
-console.log(multiply(2, 2));
-console.log(multiply(6, 9));
-
-// > deno run example.ts
-// ---------------------
-// [output]:
-// 4
-// 54
-```
-
-> For more examples of using Deno, <https://deno.land/manual/examples>
+> You will need all [Nodejs](https://nodejs.org/en), [Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno), [ngrok](https://ngrok.com/download) installed.
 
 ### Fork this repo
 
@@ -45,106 +22,11 @@ Clicking the fork button on the top right will clone the repository to your own 
 
 ### Setup environment
 
-Create a copy of `.env.example` file and rename the copy to `.env`
+Run and follow
 
-Even for development, you need to fill in a lot of variables:
-`APP_ID`, `PUBLIC_KEY`, `GUILD_ID` `BOT_TOKEN`, and `FAUNA_SECRET` are required to run the discord bot.
-
-Go to <https://discord.com/developers/applications>, and create a new application.
-
-![image](https://user-images.githubusercontent.com/52022280/213862477-28da4498-6bdd-4b56-a116-8ad04d177767.png)
-
-- Copy "APPLICATION ID" to "APP_ID"
-- Copy "PUBLIC KEY" to "PUBLIC_KEY"
-
-![image](https://user-images.githubusercontent.com/52022280/213862634-65d22a57-e556-4fc8-b8d6-8abf45a532b1.png)
-
-Navigate to "Bot" from the website's sidebar, and find "TOKEN", Copy it to "BOT_TOKEN"
-
-One more last thing you need is a Discord Server ID. You can get that by enabling "Developer Mode" in your Discord client.
-
-It's available in the "Advanced" section of the settings.
-
-![image](https://user-images.githubusercontent.com/52022280/213862953-7108c3c9-bf37-408a-b923-f840fc5c32f1.png)
-
-Then go to your server, and right-click the name, a new button called "Copy ID" will appear in the context menu.
-
-![image](https://user-images.githubusercontent.com/52022280/213863043-57408ed3-a533-4430-9dfd-bd77a0bcf322.png)
-
-"Copy ID" to "GUILD_ID" in `.env`
-
-### Invite the bot to your server
-
-`https://discord.com/api/oauth2/authorize?client_id=APPLICATION_ID&scope=applications.commands`
-
-Replace "APPLICATION_ID" with your own app id that was copied in the previous step. Then navigate to the URL, and invite it to the server that you just copied the ID of.
-
-### Register slash commands
-
-the `update_commands.ts` file contains all the slash commands that Fable has.
-
-Since you just created a new bot, it has no slash commands available. Discord does not detect commands automatically, you need to tell discord what commands users can use. And every time you make any changes to slash commands in `update_commands.ts` you will need to re-run the script.
-
-```bash
-deno run --allow-read --allow-env --allow-net update_commands.ts
+```sh
+./setup.sh
 ```
-
-![image](https://user-images.githubusercontent.com/52022280/213863325-79f7a2b5-ea37-41b3-92c9-c948059fdaba.png)
-
-> If the commands don't appear instantly in your server, like the image above, Then make sure that the "APP_ID", "BOT_TOKEN", and "GUILD_ID" are defined correctly in `.env`.
-
-### Running the bot
-
-If you try calling any of the commands above, it will fail because your bot is not running yet, to run the bot you need to call.
-
-```bash
-deno run --watch --allow-net --allow-read --allow-env ./src/interactions.ts
-```
-
-> or `deno task start` (a shortcut to the same command, shortcuts are defined in `deno.json`)
-
-But this just runs the bot locally on `http://localhost:8000`, **discord can't call your localhost.**
-
-You need to either open the port on your router, or the better option run a tunnel service like ngrok.
-
-```bash
-ngrok http 127.0.0.1:8000
-```
-
-When using ngrok, your URL will look like this:
-
-`https://5c0c-102-42-234-150.eu.ngrok.io/`
-
-Copy it, and go back to the discord portal, under your app id, you can see "INTERACTIONS ENDPOINT URL", that is where you need to paste your URL.
-
-![image](https://user-images.githubusercontent.com/52022280/216799865-5344df5c-7c13-4492-a390-ccfcde37adc3.png)
-
-Click "Save Changes", and you are done. your bot should be ready and running. Test it on your server, And if you have any troubles, shot us a message in [discord][discord].
-
-> instead of using `deno task start` use `deno task tunnel` which is a shortcut to run both the bot and ngrok together (linux-only)
-
-### FaunaDB
-
-1. Sign up for a free account  
-  _Sign up at <https://dashboard.fauna.com/accounts/register>._
-
-2. Create a database  
-  _Click **[ NEW DATABASE ]**. Select the **US** region group._
-
-3. Create an access key  
-  Click **[ SECURITY ]** in the left-side navigation menu. Create a new key for your database. replace "FAUNA_SECRET" with the key.
-
-_For a more detailed description of the signup and database creation steps, see the [official quick start](https://docs.fauna.com/fauna/current/learn/quick_start/quick_start)._
-
-You need to run `update_models.ts` anytime you make changes to the functions in `models` directory, and need to run the following anytime you make changes to the `schema.gql`
-
-We just always run them both
-
-```bash
-deno run -A update_schema.ts && deno run -A update_models.ts
-```
-
-You should run them if you just finished creating a new database.
 
 ### What's next?
 
