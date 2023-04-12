@@ -1,5 +1,5 @@
 1. Sign up for a free account  
-  _Sign up at <https://dashboard.fauna.com/accounts/register>._
+  _Sign up at <https://dashboard.fauna.com/accounts/register>_
 
 2. Create a database  
   _Click **[ NEW DATABASE ]**. Select the **US** region group._
