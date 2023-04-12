@@ -7,8 +7,7 @@ discuss things related to development.
 
 **Packs Documentation**
 
-- [Create Packs](https://github.com/fable-community/fable-pack-example)
-- [manifest.json](https://github.com/fable-community/docs)
+- [Creating Packs](https://github.com/fable-community/fable-pack-example)
 
 **Usefull Links**
 
@@ -16,7 +15,7 @@ discuss things related to development.
 - [Installing Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno)
 - [Setting Up FaunaDB](https://github.com/ker0olos/fable/wiki/FaunaDB)
 - [Get Server Id](https://github.com/ker0olos/fable/wiki/Get-Server-ID)
-- [Selfhosting](https://github.com/ker0olos/fable/wiki/Selfhosting)  
+- [Self-hosting](https://github.com/ker0olos/fable/wiki/Selfhosting)  
 
 **Tech Stack**
 
