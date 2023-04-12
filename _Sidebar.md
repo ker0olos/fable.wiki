@@ -10,5 +10,5 @@ For information related to the gameplay, please call `/help`
   - [Setting Up FaunaDB](https://github.com/ker0olos/fable/wiki/FaunaDB)
   - [Get Server Id](https://github.com/ker0olos/fable/wiki/Get-Server-ID)
   - [Self-hosting](https://github.com/ker0olos/fable/wiki/Selfhosting)  
-  - [Create Packs](https://github.com/fable-community/example-pack)
+  - [Creating Packs](https://github.com/fable-community/fable-pack-example)
   - [manifest.json Docs](https://github.com/fable-community/docs)
