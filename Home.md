@@ -26,13 +26,15 @@ discuss things related to development.
 - Deno Deploy (Production)
 
 > **Note** Fable uses Discord Interactions Endpoints
-> It doesn't connect to Discord Gateway
+> (It doesn't connect to Discord Gateway)
+
+> We don't use libraries like discord.js or any other
 
 # Getting Involved
 
 If you're interested in joining the community and helping us make a better Fable, there are two ways to go:
 
-- Contributing with code
+- Contributing to code
 - Improving the builtin packs
   - Our builtin packs are like any other community pack, they use `manifest.json` you can find them directly at `/packs`
   - The `vtubers` pack is missing Hololive JP, other vtuber agencies, and independent vtubers.
