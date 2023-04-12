@@ -25,9 +25,6 @@ If you're interested in joining the community and helping us make a better Fable
 
 ## Contributing with Code
 
-> We have the [#discussions](https://discord.gg/Nc6MHtmxmh) channel in our discord, where you can
-discuss things related to development. We also have the [#help-and-questions](https://discord.gg/H69RVBxeYY) channel, where you can ask any questions you have about contributing
-
 ### Getting Setup
 
 > You will need all [Nodejs](https://nodejs.org/en), [Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno), [ngrok](https://ngrok.com/download) installed.
