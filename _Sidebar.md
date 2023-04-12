@@ -2,15 +2,13 @@ This wiki is related to Fable's source code and packs creation
 
 For information related to the gameplay, please call `/help`
 
-- [Roadmap](https://github.com/ker0olos/fable/issues/1)  
+
 
 **Useful Links**
+   - [Roadmap](https://github.com/ker0olos/fable/issues/1)  
   - [Installing Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno)
   - [Setting Up FaunaDB](https://github.com/ker0olos/fable/wiki/FaunaDB)
   - [Get Server Id](https://github.com/ker0olos/fable/wiki/Get-Server-ID)
   - [Selfhosting](https://github.com/ker0olos/fable/wiki/Selfhosting)  
-
-**Packs Documentation**
-
-- [Create Packs](https://github.com/fable-community/example-pack)
-- [manifest.json](https://github.com/fable-community/docs)
+  - [Create Packs](https://github.com/fable-community/example-pack)
+  - [manifest.json Docs](https://github.com/fable-community/docs)
