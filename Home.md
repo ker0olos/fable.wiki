@@ -40,11 +40,13 @@ Clicking the fork button on the top right will clone the repository to your own 
 
 ### Setup environment
 
-Run and follow
+Run and follow the script instructions 
 
 ```sh
 ./setup.sh
 ```
+
+> If you are using Windows, I recommend you stop doing that.
 
 ### Stack
 
