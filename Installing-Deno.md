@@ -2,8 +2,8 @@ Fable is built with [Deno](https://deno.land), it's a replacement for the more w
 
 ![image](https://user-images.githubusercontent.com/52022280/232195864-9d2aaa8f-8106-48dd-bde5-41266cae331e.png)
 
-</br>
-</br>
+<br/>
+<br/>
 
 If you don't have Deno installed, follow <https://github.com/denoland/deno_install>
 
