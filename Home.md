@@ -12,7 +12,7 @@ discuss things related to development.
 **Usefull Links**
 
 - [Roadmap](https://github.com/ker0olos/fable/issues/1)
-- [Self-hosting](https://github.com/ker0olos/fable/wiki/Selfhosting)
+- [Self-hosting](https://github.com/ker0olos/fable/wiki/Self-hosting)
 - [Installing Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno)
 - [Setting Up FaunaDB](https://github.com/ker0olos/fable/wiki/FaunaDB)
 - [Get Server Id](https://github.com/ker0olos/fable/wiki/Get-Server-ID)
