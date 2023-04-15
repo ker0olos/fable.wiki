@@ -50,7 +50,7 @@ Run and follow the script instructions
 
 ### Stack
 
-- Deno
+- Deno (Runtime)
 - Fauna (Database)
 - React (Demo App)
 - Ngrok (Local Development)
