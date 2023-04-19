@@ -46,8 +46,6 @@ Run and follow the script instructions
 deno run -A https://raw.githubusercontent.com/ker0olos/fable/synthesis/setup.ts
 ```
 
-> If you are using Windows, I recommend you stop doing that.
-
 ### Stack
 
 - Deno (Runtime)
