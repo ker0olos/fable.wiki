@@ -18,6 +18,7 @@ Self-hosting is really easy and automated entirely by GitHub Actions and Deno De
 * [`FAUNA_SECRET` is Fauna database auth key](https://github.com/ker0olos/fable/wiki/FaunaDB) (required)
 * `GACHA` is a feature flag (`1` means enabled) (required)
 * `TRADING` is a feature flag (`1` means enabled) (required)
+* `SYNTHESIZE` is a feature flag (`1` means enabled) (required)
 * `COMMUNITY_PACKS` is a feature flag (`1` means enabled) (required)
 
 <br clear="right"/>
