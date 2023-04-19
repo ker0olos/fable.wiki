@@ -43,7 +43,7 @@ Clicking the fork button on the top right will clone the repository to your own 
 Run and follow the script instructions 
 
 ```sh
-./setup.sh
+deno run -A https://raw.githubusercontent.com/ker0olos/fable/synthesis/setup.ts
 ```
 
 > If you are using Windows, I recommend you stop doing that.
