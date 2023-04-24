@@ -29,7 +29,7 @@ If you're interested in joining the community and helping us make a better Fable
 ## Contributing with Code
 
 ### Getting Setup
-
+![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/ker0olos/fable)
 
 > You will need all [Nodejs](https://nodejs.org/en)(for now), [Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno), [ngrok](https://ngrok.com/download) installed.
 
