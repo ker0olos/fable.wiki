@@ -32,7 +32,7 @@ If you're interested in joining the community and helping us make a better Fable
 
 > You will need all [Nodejs](https://nodejs.org/en)(for now), [Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno), [ngrok](https://ngrok.com/download) installed.
 
-<a href='https://codespaces.new/ker0olos/fable'><img src='https://github.com/codespaces/badge.svg' alt='Open in GitHub Codespaces' style='max-width: 100%;'></a>
+<a href='https://codespaces.new/ker0olos/fable?quickstart=1'><img src='https://github.com/codespaces/badge.svg' alt='Open in GitHub Codespaces'></a>
 
 ### Fork this repo
 
