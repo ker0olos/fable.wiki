@@ -30,7 +30,7 @@ Self-hosting is really easy and automated entirely by GitHub Actions and Deno De
 * `APP_ID` is your discord app id (required)
 * `BOT_TOKEN` is your discord bot token (required)
 * [`FAUNA_SECRET` is Fauna database auth key](https://github.com/ker0olos/fable/wiki/FaunaDB) (required)
-* [`DENO_ID` is deno deploy project name](https://dash.deno.com) (required)
+* [`DENO_ID` is deno deploy project name](https://dash.deno.com) (required) (e.g. "self-fabled" in the above image)
 * You can safely ignore the rest if you only plan to make changes to your `main` branch the dummy variables are used to run tests on feature branches 
 
 <br clear="right"/>
