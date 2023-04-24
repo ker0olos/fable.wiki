@@ -30,6 +30,7 @@ If you're interested in joining the community and helping us make a better Fable
 
 ### Getting Setup
 
+
 > You will need all [Nodejs](https://nodejs.org/en)(for now), [Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno), [ngrok](https://ngrok.com/download) installed.
 
 ### Fork this repo
