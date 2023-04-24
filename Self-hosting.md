@@ -2,7 +2,7 @@ Self-hosting is really easy and automated entirely by GitHub Actions and Deno De
 
 > **Warning** You need to make at least one new commit on the fork for your version of Fable to deploy properly  
 
-<img align="right" width="700" src="https://user-images.githubusercontent.com/52022280/234090984-c5f97799-0f6c-4fac-8f5c-8c3d56937592.png"/>
+<img align="right" width="700" src="https://user-images.githubusercontent.com/52022280/234091199-2520a7e9-d3da-4e81-b978-200dbee853ad.png"/>
 
 ### Deno Deploy
 
