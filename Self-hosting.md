@@ -38,7 +38,7 @@ Self-hosting is really easy and automated entirely by GitHub Actions and Deno De
 
 ### Last Step
 
-Now go do your discord developers portal and put the deno deploy URL (https://project_name.deno.dev) into the "INTERACTIONS ENDPOINT URL" box.
+Now go do your discord developers portal and put the deno deploy URL (https://deno_id.deno.dev) into the "INTERACTIONS ENDPOINT URL" box.
 
 That's it, Your version of Fable should work once you make any new commits to the "main" branch, so that all the github actions are triggered.
 
