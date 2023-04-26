@@ -42,5 +42,4 @@ Now go do your discord developers portal and put the deno deploy URL (https://de
 
 That's it, Your version of Fable should work once you make any new commits to the "main" branch, so that all the github actions are triggered.
 
-<img align="right" width="700" src="https://user-images.githubusercontent.com/52022280/231624659-148a1e64-9f4d-4ce0-8425-03f7370a4efe.png"/>
-
+<img align="right" width="700" src="https://user-images.githubusercontent.com/52022280/234547114-2b7c8421-2b67-4242-b872-6c56ee88ed35.png"/>
