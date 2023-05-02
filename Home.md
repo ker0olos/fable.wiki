@@ -12,6 +12,7 @@ discuss things related to development.
 **Usefull Links**
 
 - [Roadmap](https://github.com/ker0olos/fable/issues/1)
+- [Fable Uptime](https://fablebot.betteruptime.com)
 - [Self-hosting](https://github.com/ker0olos/fable/wiki/Self-hosting)
 - [Installing Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno)
 - [Setting Up FaunaDB](https://github.com/ker0olos/fable/wiki/FaunaDB)
