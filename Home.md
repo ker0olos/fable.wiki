@@ -9,10 +9,13 @@ discuss things related to development.
 
 - [Creating Packs](https://github.com/fable-community/fable-pack-example)
 
-**Usefull Links**
+**Useful Links**
 
+- [Status](https://fables.betteruptime.com)
 - [Roadmap](https://github.com/ker0olos/fable/issues/1)
-- [Status](https://fablebot.betteruptime.com)
+
+**Useful Documentations**
+
 - [Self-hosting](https://github.com/ker0olos/fable/wiki/Self-hosting)
 - [Installing Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno)
 - [Setting Up FaunaDB](https://github.com/ker0olos/fable/wiki/FaunaDB)
