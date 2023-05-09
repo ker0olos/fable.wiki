@@ -5,7 +5,7 @@ For information related to the gameplay, please call `/help`
 
 
 **Useful Links**
-  - [Status](https://fables.betteruptime.com)
+  - [Status](https://fable.instatus.com)
   - [Roadmap](https://github.com/ker0olos/fable/issues/1)
   - [Creating Packs](https://github.com/fable-community/fable-pack-example)
   - [Self-hosting](https://github.com/ker0olos/fable/wiki/Self-hosting)  
