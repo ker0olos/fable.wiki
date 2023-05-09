@@ -11,7 +11,7 @@ discuss things related to development.
 
 **Useful Links**
 
-- [Status](https://fables.betteruptime.com)
+- [Status](https://fable.instatus.com)
 - [Roadmap](https://github.com/ker0olos/fable/issues/1)
 
 **Useful Documentations**
