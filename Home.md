@@ -25,11 +25,15 @@ discuss things related to development.
 
 If you're interested in joining the community and helping us make a better Fable, there are two ways to go:
 
-- Contributing to code
-- [Sponsor the developers](https://github.com/sponsors/ker0olos)
-- Improving the builtin packs
-  - Our builtin packs are like any other community pack, they use `manifest.json` you can find them directly at `/packs`
-  - The `vtubers` pack is missing Hololive JP, other vtuber agencies, and independent vtubers.
+- [Sponsor (Donate)](https://github.com/sponsors/ker0olos)
+- [Contributing with Code](#contributing-with-code)
+- Create Community Packs  
+  _Since Fable only includes anime, vtubers. There are no video game characters, most games don't have packs yet._
+  - Genshin Impact
+  - Blue Archive
+  - Counter;Side
+- Improving Built-in Packs
+  - The `vtubers` pack lacks Hololive JP, other vtuber agencies, and independent vtubers.
 
 ## Contributing with Code
 
@@ -43,7 +47,7 @@ If you're interested in joining the community and helping us make a better Fable
 
 Clicking the fork button on the top right will clone the repository to your own account. From there you can clone it to your machine.
 
-> Don't know what are we talking about or never worked with git repos before? check the [first-contributions guide](https://github.com/firstcontributions/first-contributions).
+> Don't know what we are talking about or have never worked with git repos before? check the [first-contributions guide](https://github.com/firstcontributions/first-contributions).
 
 ### Setup environment
 
@@ -63,7 +67,7 @@ deno run -A setup.ts
 
 We don't use libraries like discord.js or any other
 
-We use Discord Interactions Endpoints (meaning we don't connect to discord using their websockets server).
+We use Discord Interactions Endpoints (meaning we don't connect to discord using their web sockets server).
 
 This means the code will look unfamiliar to people who are used to developing discord bots using those methods.
 
