@@ -7,7 +7,7 @@ discuss things related to development.
 
 **Packs Documentation**
 
-- [Creating Packs](https://github.com/fable-community/fable-pack-example)
+- [Creating Packs](https://packs.deno.dev)
 
 **Useful Links**
 
