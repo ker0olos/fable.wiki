@@ -32,8 +32,6 @@ If you're interested in joining the community and helping us make a better Fable
   - Genshin Impact
   - Blue Archive
   - Counter;Side
-- Improving Built-in Packs
-  - The `vtubers` pack lacks Hololive JP, other vtuber agencies, and independent vtubers.
 
 ## Contributing with Code
 
