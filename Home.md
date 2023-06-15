@@ -24,8 +24,8 @@ This wiki is related to Fable's source code and community packs.
 
 If you're interested in joining the community and helping us make a better Fable, there are two ways to go:
 
-- [Sponsor (Github)](https://github.com/sponsors/ker0olos)
-- [Sponsor (Ko-fi)](https://ko-fi.com/ker0olos)
+- [Dontate (Github)](https://github.com/sponsors/ker0olos)
+- [Dontate (Ko-fi)](https://ko-fi.com/ker0olos)
 - [Contributing with Code](#contributing-with-code)
 
 ## Contributing with Code
