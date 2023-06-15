@@ -24,13 +24,9 @@ This wiki is related to Fable's source code and community packs.
 
 If you're interested in joining the community and helping us make a better Fable, there are two ways to go:
 
-- [Sponsor (Donate)](https://github.com/sponsors/ker0olos)
+- [Sponsor (Github)](https://github.com/sponsors/ker0olos)
+- [Sponsor (Ko-fi)](https://ko-fi.com/ker0olos)
 - [Contributing with Code](#contributing-with-code)
-- Create Community Packs  
-  _Since Fable only includes anime, vtubers. There are no video game characters, most games don't have packs yet._
-  - Genshin Impact
-  - Blue Archive
-  - Counter;Side
 
 ## Contributing with Code
 
