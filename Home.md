@@ -6,7 +6,7 @@ This wiki is related to Fable's source code and community packs.
 
 **Packs Documentation**
 
-- [Creating Packs](https://packs.deno.dev)
+- [Creating your own community packs](https://packs.deno.dev)
 
 **Useful Links**
 
@@ -26,7 +26,6 @@ If you're interested in joining the community and helping us make a better Fable
 
 - [Dontate (Github)](https://github.com/sponsors/ker0olos)
 - [Dontate (Ko-fi)](https://ko-fi.com/ker0olos)
-- [Create good quality packs](https://packs.deno.dev)
 - [Contributing with Code](#contributing-with-code)
 
 ## Contributing with Code
