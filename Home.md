@@ -42,9 +42,9 @@ Clicking the fork button on the top right will clone the repository to your own 
 
 > Don't know what we are talking about or have never worked with git repos before? check the [first-contributions guide](https://github.com/firstcontributions/first-contributions).
 
-### Clone the work to your local machine 
+### Clone the fork to your local machine 
 
-And don't forget also to fetch the git submodules
+And also don't forget also to fetch the git submodules
 
 ### Setup environment
 
