@@ -1,17 +1,14 @@
 **For information related to the gameplay, please call `/help`**  
 
-This wiki is related to Fable's source code and community packs.
+This wiki is related to Fable's source code.
 
 > We also have the [#help-and-questions](https://discord.gg/H69RVBxeYY) channel, where you can ask any questions you have.
-
-**Packs Documentation**
-
-- [Creating your own community packs](https://packs.deno.dev)
 
 **Useful Links**
 
 - [Status](https://fable.instatus.com)
 - [Roadmap](https://github.com/ker0olos/fable/issues/1)
+- [Creating your own pack](https://packs.deno.dev)
 
 **Useful Documentations**
 
