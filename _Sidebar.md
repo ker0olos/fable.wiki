@@ -8,6 +8,7 @@ For information related to the gameplay, please call `/help`
   - [Status](https://fable.instatus.com)
   - [Roadmap](https://github.com/ker0olos/fable/issues/1)
   - [Creating your own pack](https://packs.deno.dev)
+  - [Contributing with Code](https://github.com/ker0olos/fable/wiki#contributing-with-code)
   - [Self-hosting](https://github.com/ker0olos/fable/wiki/Self-hosting)  
   - [Installing Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno)
   - [Setting Up FaunaDB](https://github.com/ker0olos/fable/wiki/FaunaDB)
