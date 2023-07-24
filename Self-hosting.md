@@ -5,6 +5,8 @@ Note that you need to make at least one new commit on the fork for your version 
 > **Warning** Fable Team does not provide support about self-hosting or self-hosted instances.
 > Users want to self-host and users using self-hosted instances are not supported.
 
+> **Warning** Please ignore "deploy.yml" that Deno Deploy creates, it won't work, the actual deploy script is in "deno.yml"
+
 <img align="right" width="700" src="https://user-images.githubusercontent.com/52022280/234091199-2520a7e9-d3da-4e81-b978-200dbee853ad.png"/>
 
 ### Deno Deploy
