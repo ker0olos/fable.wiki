@@ -1,4 +1,4 @@
-__You don't need to self-host to use Fable on your server__
+__You don't need to self-host to use Fable on your server.__
 
 > Fable Team does not provide support about self-hosting and won't help you set up self-hosted instances 
 
