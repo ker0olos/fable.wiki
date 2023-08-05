@@ -6,9 +6,9 @@ __You don't need to self-host to use Fable on your server__
 
 Self-hosting is automated entirely by GitHub Actions and Deno Deploy.
 
-**Note** Please ignore "deploy.yml" that Deno Deploy creates,
-It won't work, the actual deploy script is called "deno.yml"
-Just follow the steps below
+**Note** Please ignore "deploy.yml" that Deno Deploy creates,  
+It won't work, the actual deploy script is called "deno.yml" and you don't need to touch or edit it.  
+Just follow the steps below.
 
 **Note** That when you are done you need to make at least one new commit on the fork for Fable to deploy properly  
 
