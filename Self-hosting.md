@@ -10,8 +10,6 @@ Self-hosting is automated entirely by GitHub Actions and Deno Deploy.
 It won't work, the actual deploy script is called "deno.yml" and you don't need to touch or edit it.  
 Just follow the steps below.
 
-**Note** That when you are done you need to make at least one new commit on the fork for Fable to deploy properly  
-
 <img align="right" width="700" src="https://user-images.githubusercontent.com/52022280/234091199-2520a7e9-d3da-4e81-b978-200dbee853ad.png"/>
 
 ### Deno Deploy
@@ -32,7 +30,7 @@ Just follow the steps below.
 ### GitHub actions
 
 1. On your fork
-2. Go to https://github.com/[YOUR_USERNAME]/fable/settings/secrets/actions
+2. Go to **Settings** -> **Secrets** -> **Actions**
 3. Fill in the following variables
 
 <img align="right" width="700" src="https://user-images.githubusercontent.com/52022280/231621403-b81909e4-4eef-4ab3-878e-04bd2b11c98c.png"/>
@@ -45,6 +43,10 @@ Just follow the steps below.
 
 <br clear="right"/>
 <br/>
+
+### Deploy
+
+**Note** When you are done you need to make at least one new commit on the fork for Fable to deploy properly, you can edit .env.example and add an empty space. 
 
 ### Last Step
 
