@@ -1,11 +1,16 @@
-Self-hosting is really easy and automated entirely by GitHub Actions and Deno Deploy.
+__You don't need to self-host to use Fable on your server__
 
-Note that you need to make at least one new commit on the fork for your version of Fable to deploy properly  
+> Fable Team does not provide support about self-hosting and won't help you set up self-hosted instances 
 
-> **Warning** Fable Team does not provide support about self-hosting or self-hosted instances.
-> Users want to self-host and users using self-hosted instances are not supported.
+> Users using self-hosted instances are not supported
 
-> **Warning** Please ignore "deploy.yml" that Deno Deploy creates, it won't work, the actual deploy script is in "deno.yml"
+Self-hosting is automated entirely by GitHub Actions and Deno Deploy.
+
+**Note** Please ignore "deploy.yml" that Deno Deploy creates,
+It won't work, the actual deploy script is called "deno.yml"
+Just follow the steps below
+
+**Note** That when you are done you need to make at least one new commit on the fork for Fable to deploy properly  
 
 <img align="right" width="700" src="https://user-images.githubusercontent.com/52022280/234091199-2520a7e9-d3da-4e81-b978-200dbee853ad.png"/>
 
@@ -26,7 +31,7 @@ Note that you need to make at least one new commit on the fork for your version 
 
 ### GitHub actions
 
-1. Fork this repo
+1. On your fork
 2. Go to https://github.com/[YOUR_USERNAME]/fable/settings/secrets/actions
 3. Fill in the following variables
 
