@@ -1,8 +1,6 @@
 __You don't need to self-host to use Fable on your server.__
 
-> Fable Team does not provide support about self-hosting and won't help you set up self-hosted instances 
-
-> Users using self-hosted instances are not supported
+> Fable Team does not provide support about self-hosting and WON'T help you set up self-hosted instances, asking for help in the server will only result in you getting muted or banned. 
 
 Self-hosting is automated entirely by GitHub Actions and Deno Deploy.
 
