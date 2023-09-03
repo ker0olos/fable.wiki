@@ -40,7 +40,7 @@ Our team does not provide support about self-hosting and won't help you set-up s
 
 - Go back to your Github fork
 - Navigate to `.github/workflows/deno.yml` click the edit button then scroll down until you find `${{ secrets.DENO_ID }}`
-- Replace it with your Deno ID (e.g. "self-fabled" in the above image)
+- Replace it with your Deno ID (e.g. "self-fabled" in the first image)
 - Click commit to save the changes
 
 <br clear="right"/>
