@@ -36,8 +36,15 @@ Our team does not provide support about self-hosting and won't help you set-up s
 <br/>
 
 ### Deploy
+<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/5f7e7499-7cd3-4ace-8cff-f7a4788fc0e0"/>
 
-Back to your Github fork, navigate to `.github/workflows/deno.yml` click the edit button then scroll down until you find ` ${{ secrets.DENO_ID }}` replace it with your deno project id (e.g. "self-fabled" in the above image) - then click commit to save the new file.
+- Go back to your Github fork
+- Navigate to `.github/workflows/deno.yml` click the edit button then scroll down until you find ` ${{ secrets.DENO_ID }}`
+- Replace it with your Deno ID (e.g. "self-fabled" in the above image)
+- Click commit to save the changes
+
+<br clear="right"/>
+<br/>
 
 ### Last Step
 
