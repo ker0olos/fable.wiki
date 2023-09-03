@@ -39,7 +39,7 @@ Our team does not provide support about self-hosting and won't help you set-up s
 <img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/5f7e7499-7cd3-4ace-8cff-f7a4788fc0e0"/>
 
 - Go back to your Github fork
-- Navigate to `.github/workflows/deno.yml` click the edit button then scroll down until you find ` ${{ secrets.DENO_ID }}`
+- Navigate to `.github/workflows/deno.yml` click the edit button then scroll down until you find `${{ secrets.DENO_ID }}`
 - Replace it with your Deno ID (e.g. "self-fabled" in the above image)
 - Click commit to save the changes
 
