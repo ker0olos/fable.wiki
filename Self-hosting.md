@@ -1,8 +1,5 @@
 __You don't need to self-host to use Fable on your server.__
 
-**Warning**  
-[Fable just moved its database recently to Deno Deploy KV which is in closed beta, you will have to be accepted into the beta before you can self-host.](https://dash.deno.com/kv)
-
 Our team does not provide support about self-hosting and won't help you set-up self-hosted instances, asking for help in the discord server will only result in you getting muted.
 
 <img align="right" width="700" src="https://user-images.githubusercontent.com/52022280/234091199-2520a7e9-d3da-4e81-b978-200dbee853ad.png"/>
