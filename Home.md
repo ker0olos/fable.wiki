@@ -53,9 +53,9 @@ deno run -A setup.ts
 ### Stack
 
 - Deno (Runtime)
-- Fauna (Database)
 - Ngrok (Local Development)
 - Deno Deploy (Production)
+- Deno Deploy KV (Database)
 
 We don't use libraries like discord.js or any other
 
