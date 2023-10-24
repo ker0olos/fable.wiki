@@ -1,4 +1,4 @@
-**For information related to the gameplay, please call `/help`**  
+**For information related to the gameplay, please call `/help` in discord**  
 
 This wiki is related to Fable's source code.
 
