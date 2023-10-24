@@ -24,7 +24,7 @@ Our team does not provide support about self-hosting and won't help you set-up s
 2. Go to **Settings** -> **Secrets** -> **Actions**
 3. Fill in the following variables
 
-<img align="right" width="700" src="https://user-images.githubusercontent.com/52022280/231621403-b81909e4-4eef-4ab3-878e-04bd2b11c98c.png"/>
+<img align="right" width="700" src="https://github.com/ker0olos/fable/assets/52022280/1acf0299-42eb-418a-ab41-b3a6888ddcbf"/>
 
 * `APP_ID` is your discord app id (required)
 * `BOT_TOKEN` is your discord bot token (required)
