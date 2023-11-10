@@ -19,6 +19,8 @@ Our team does not provide support about self-hosting and won't help you set-up s
 * `APP_ID` is your discord app id (required)
 * `PUBLIC_KEY` is your discord app public key (required)
 
+7. Yes, this time, click this blue button that says save.
+
 <br clear="right"/>
 
 ### GitHub actions
