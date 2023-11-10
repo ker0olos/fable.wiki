@@ -3,9 +3,8 @@ __You don't need to self-host to use Fable on your server.__
 Our team does not provide support about self-hosting and won't help you set-up self-hosted instances, asking for help in the discord server will only result in you getting muted.
 
 
-<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/f7a397a8-1e4a-4be3-bcc2-d8e8a67adf4b.png"/>
-<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/9707c68e-e309-4fa4-86c1-5b9e23c9b1e8.png"/>
-<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/e62a129b-491e-4c62-8c8c-fbb76f941bba.png"/>
+<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/f04edee3-cd4e-48cf-8336-acefd65efa0e.png"/>
+
 
 ### Deno Deploy
 
