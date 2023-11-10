@@ -2,7 +2,10 @@ __You don't need to self-host to use Fable on your server.__
 
 Our team does not provide support about self-hosting and won't help you set-up self-hosted instances, asking for help in the discord server will only result in you getting muted.
 
-<img align="right" width="700" src="https://user-images.githubusercontent.com/52022280/234091199-2520a7e9-d3da-4e81-b978-200dbee853ad.png"/>
+
+<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/f7a397a8-1e4a-4be3-bcc2-d8e8a67adf4b.png"/>
+<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/9707c68e-e309-4fa4-86c1-5b9e23c9b1e8.png"/>
+<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/e62a129b-491e-4c62-8c8c-fbb76f941bba.png"/>
 
 ### Deno Deploy
 
@@ -10,8 +13,9 @@ Our team does not provide support about self-hosting and won't help you set-up s
 2. Go to <https://dash.deno.com>
 3. Click New Project
 4. From "Deploy from GitHub repository" Select your fork of Fable
-5. Select the "main" branch then select "GitHub Actions"
-6. Add the following env vars
+5. Select the "main" branch then select "Build step with github actions"
+5. **Ignore the big blue button**
+6. Go to setting and add the following env vars
 
 * `APP_ID` is your discord app id (required)
 * `PUBLIC_KEY` is your discord app public key (required)
