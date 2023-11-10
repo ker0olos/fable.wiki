@@ -13,13 +13,13 @@ Our team does not provide support about self-hosting and won't help you set-up s
 3. Click New Project
 4. From "Deploy from GitHub repository" Select your fork of Fable
 5. Select the "main" branch then select "Build step with github actions"
-5. **Ignore the big blue button that says edit in github**
-6. Go to settings and add the following env vars
+6. **Ignore the big blue button that says edit in github**
+7. Go to settings and add the following env vars
 
 * `APP_ID` is your discord app id (required)
 * `PUBLIC_KEY` is your discord app public key (required)
 
-7. Yes, this time, click this blue button that says save.
+8. Yes, this time, click this blue button that says save.
 
 <br clear="right"/>
 
