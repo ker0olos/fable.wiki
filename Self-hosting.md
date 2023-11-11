@@ -26,11 +26,18 @@ Our team does not provide support about self-hosting and won't help you set-up s
 1. On your fork
 2. Go to **Settings** -> **Secrets** -> **Actions**
 3. Fill in the following variables
+
 <img align="right" width="700" src="https://github.com/ker0olos/fable/assets/52022280/1acf0299-42eb-418a-ab41-b3a6888ddcbf"/>
+
 * `APP_ID` is your discord app id (required)
 * `BOT_TOKEN` is your discord bot token (required)
+
+<br clear="right"/>
+<br/>
+
+<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/35648dcf-8236-4753-9a1c-a30d60006f33"/>
+
 4. Go to the "Actions" tab and confirm running workflows
-<img align="right" width="700" src="https://github.com/ker0olos/fable/assets/52022280/35648dcf-8236-4753-9a1c-a30d60006f33"/>
 
 
 <br clear="right"/>
