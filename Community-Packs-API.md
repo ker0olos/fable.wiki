@@ -1,4 +1,4 @@
-If you want to create your own community pack editor (similar to https://packs.deno.dev) you can use our public API.
+**If you want to create your own community pack editor (similar to https://packs.deno.dev) you can use our public API.**
 
 - `/api/user` (`GET`)  
 _requires an `authorization` header that is a valid discord access token, from any normal discord app with minimal permissions, only required to verify the user's discord id._  
