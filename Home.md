@@ -53,7 +53,7 @@ deno run -A setup.ts
 
 - Deno (Runtime)
 - Deno Deploy (Production)
-- Deno Deploy KV (Database)
+- Deno Deploy KV (Database)  
 _(Sponsor us already, Deno.)_
 
 We don't use libraries like discord.js or any other
