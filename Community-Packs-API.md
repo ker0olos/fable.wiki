@@ -10,6 +10,10 @@ _requires an `authorization` header_
 _requires a valid `manifest` object in the body e.g. `{ manifest: Manifest }`_
 _publish a new pack (or update an existing pack provided the user (co-)own the pack)._
 
+- `/api/pack:/packId` (`GET`)  
+_returns a single pack manifest_  
+_if the pack is private then an `authorization` header is required_
+
 - `/api/popular` (`GET`)  
 _returns a pagainated list of the most used packs with a default limit of 20_  
 _optionally takes the URL queries: `limit` & `offset`_
