@@ -14,7 +14,6 @@ This wiki is related to Fable's source code.
 
 - [Self-hosting](https://github.com/ker0olos/fable/wiki/Self-hosting)
 - [Installing Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno)
-- [Get Server Id](https://github.com/ker0olos/fable/wiki/Get-Server-ID)
 
 # Getting Involved
 
