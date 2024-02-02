@@ -9,7 +9,6 @@ This wiki is related to Fable's source code.
 - [Status](https://fable.instatus.com)
 - [Roadmap](https://github.com/ker0olos/fable/issues/1)
 - [Creating your own pack](https://packs.deno.dev)
-- [Community Packs API](https://github.com/ker0olos/fable/wiki/Community-Packs-API)
 
 **Useful Documentations**
 
