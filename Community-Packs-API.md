@@ -17,6 +17,6 @@ _if the pack is private then an `authorization` header is required_
 -->
 
 - `/api/popular` (`GET`)  
-_returns a list of the most used packs_
-_returned data is pagainated with a default limit of 20_
+_returns a list of the most used packs_  
+_returned data is pagainated with a default limit of 20_  
 _optionally takes the URL queries: `limit` & `offset`_
