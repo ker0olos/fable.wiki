@@ -1,6 +1,13 @@
-__You don't need to self-host to use Fable on your server.__
+> [!IMPORTANT]  
+> **You don't need to self-host to use Fable!**  
+> _You can invite our [official bot](https://fable.deno.dev/invite) to your server for free._ 
 
-Our team does not provide support about self-hosting and won't help you set-up self-hosted instances, asking for help in the discord server will only result in you getting muted.
+> [!WARNING]  
+> **After [#323](https://github.com/ker0olos/fable/pull/323), We are switching to MongoDB!**  
+> Please be aware before updating your instances.
+
+
+Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server will only result in you getting muted.
 
 
 <img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/f04edee3-cd4e-48cf-8336-acefd65efa0e.png"/>
@@ -47,7 +54,7 @@ Our team does not provide support about self-hosting and won't help you set-up s
 <img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/5f7e7499-7cd3-4ace-8cff-f7a4788fc0e0"/>
 
 - Go back to your Github fork
-- Navigate to `.github/workflows/deno.yml` click the edit button then scroll down until you find `${{ secrets.DENO_ID }}`
+- Navigate to `.github/workflows/deploy.yml` click the edit button then scroll down until you find `${{ secrets.DENO_ID }}`
 - Replace it with your Deno ID (e.g. "self-fabled" in the first image)
 - Click commit to save the changes
 
