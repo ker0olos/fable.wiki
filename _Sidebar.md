@@ -1,6 +1,6 @@
-This wiki is related to Fable's source code
-
-For information related to the gameplay, please call `/help` in discord
+> [!IMPORTANT]
+> **This wiki is only about Fable's source code**  
+> For information related to the gameplay, please call `/help` in discord
 
 
 
