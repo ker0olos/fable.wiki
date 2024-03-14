@@ -54,7 +54,7 @@ deno run -A setup.ts
 - Deno (Runtime)
 - Deno Deploy (Production)
 - Deno Deploy KV (Database)  
-_(Sponsor us already, Deno.)_
+_Switching to MongoDB soon (#323)_
 
 We don't use libraries like discord.js or any other
 
