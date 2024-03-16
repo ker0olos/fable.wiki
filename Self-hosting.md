@@ -4,7 +4,7 @@
 
 > [!WARNING]  
 > **After [#323](https://github.com/ker0olos/fable/pull/323), We are switching to MongoDB!**  
-> Please be aware before updating your instances.
+> Please be aware before updating your running instances.
 
 
 Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server will only result in you getting muted.
