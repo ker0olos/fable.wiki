@@ -4,7 +4,7 @@
 
 > [!WARNING]  
 > **We switched to MongoDB recently!**  
-> Please be aware before updating your running instances
+> Please be aware before updating your running instances  
 > `db/_restore_kv_to_mongo.ts` can automate moving your old database to Mongo.
 
 
