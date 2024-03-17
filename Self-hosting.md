@@ -3,8 +3,9 @@
 > _You can invite our [official bot](https://fable.deno.dev/invite) to your server for free._ 
 
 > [!WARNING]  
-> **After [#323](https://github.com/ker0olos/fable/pull/323), We are switching to MongoDB!**  
-> Please be aware before updating your running instances.
+> **We switched to MongoDB recently!**  
+> Please be aware before updating your running instances
+> `db/_restore_kv_to_mongo.ts` can automate moving your old database to Mongo.
 
 
 Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server will only result in you getting muted.
