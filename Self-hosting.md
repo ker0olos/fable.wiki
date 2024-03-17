@@ -14,6 +14,11 @@ Our team does not provide support about self-hosting and won't help you setup se
 <img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/f04edee3-cd4e-48cf-8336-acefd65efa0e.png"/>
 
 
+### MongoDB 
+
+1. Follow any guide online to get a Mongo database online and get the connection URI, the fastest way is through [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register) which offers a free tier.
+2. Your database must have ReplicaSet enabled. 
+
 ### Deno Deploy
 
 1. Fork this repo
@@ -25,6 +30,7 @@ Our team does not provide support about self-hosting and won't help you setup se
 7. Go to settings and add the following env vars
 * `APP_ID` is your discord app id (required)
 * `PUBLIC_KEY` is your discord app public key (required)
+* `MONGO_URI` a MongoDB connection uri  (required)
 8. Yes, this time, click this blue button that says save.
 
 <br clear="right"/>
@@ -39,6 +45,7 @@ Our team does not provide support about self-hosting and won't help you setup se
 
 * `APP_ID` is your discord app id (required)
 * `BOT_TOKEN` is your discord bot token (required)
+* `MONGO_URI` your mongodb connection uri again (required)
 
 <br clear="right"/>
 <br/>
