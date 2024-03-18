@@ -47,6 +47,7 @@ Run and follow the script instructions
 
 ```sh
 deno run -A setup.ts
+deno task dev
 ```
 
 ### Stack
