@@ -4,6 +4,19 @@
 
 > We also have the [#help-and-questions](https://discord.gg/H69RVBxeYY) channel, where you can ask any questions you have.
 
+
+> [!WARNING]  
+> **We switched to MongoDB recently!**  
+> Please be aware before updating your running instances  
+> `db/_restore_kv_to_mongo.ts` can automate moving your old database to Mongo.
+
+
+> [!WARNING]  
+> **We switched from AniList recently!**  
+> Please be aware before updating your running instances  
+> Our new animanga database is still private so updating your self-host will break them.
+> We are working on a making it public but can take few more weeks.
+
 **Useful Links**
 
 - [Status](https://fable.instatus.com)
