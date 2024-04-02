@@ -17,7 +17,7 @@ Our team does not provide support about self-hosting and won't help you setup se
 ### MongoDB 
 
 1. Follow any guide online to get a Mongo database online and get the connection URI, the fastest way is through [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register) which offers a free tier.
-2. Your database must have ReplicaSet enabled. 
+2. If not using Atlas make sure your database has ReplicaSet enabled. 
 
 ### Deno Deploy
 
@@ -30,8 +30,8 @@ Our team does not provide support about self-hosting and won't help you setup se
 7. Go to settings and add the following env vars
 * `APP_ID` is your discord app id (required)
 * `PUBLIC_KEY` is your discord app public key (required)
-* `MONGO_URI` a MongoDB connection uri  (required)
-8. Yes, this time, click this blue button that says save.
+* `MONGO_URI` a MongoDB connection URI  (required)
+8. This time, click the blue button that says save.
 
 <br clear="right"/>
 
