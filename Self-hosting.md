@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> _You can invite our [official verfied bot](https://fable.deno.dev/invite) to your server for free._ 
+> _You can invite our [official verfied bot](https://fable.deno.dev/invite) to your server for free._   
 > **You don't need to self-host Fable to use it!**  
 
 Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server will only result in you getting muted.
