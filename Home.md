@@ -4,12 +4,6 @@
 
 > We also have the [#help-and-questions](https://discord.gg/H69RVBxeYY) channel, where you can ask any questions you have.
 
-
-> [!WARNING]  
-> **We switched to MongoDB recently!**  
-> Please be aware before updating your running instances  
-> `db/_restore_kv_to_mongo.ts` can automate moving your old database to Mongo.
-
 **Useful Links**
 
 - [Status](https://fable.instatus.com)
