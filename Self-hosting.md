@@ -11,8 +11,8 @@ Our team does not provide support about self-hosting and won't help you setup se
 1. Follow any guide online to get a Mongo database online and get the connection URI, the fastest way is through [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register) which offers a free tier.
 2. If not using Atlas make sure your database has ReplicaSet enabled. 
 
-<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/355b0edc-2488-4c99-b048-64915dd6a6be"/>
-<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/0da2f17b-9eb0-4883-8d66-a24707f6ac3a"/>
+<img align="right" width="300" src="https://github.com/ker0olos/fable/assets/52022280/355b0edc-2488-4c99-b048-64915dd6a6be"/>
+<img align="right" width="300" src="https://github.com/ker0olos/fable/assets/52022280/0da2f17b-9eb0-4883-8d66-a24707f6ac3a"/>
 
 ### Deno Deploy
 
@@ -37,4 +37,4 @@ Our team does not provide support about self-hosting and won't help you setup se
 
 That's it, Your instance of Fable should be working.
 
-<img align="right" width="700" src="https://user-images.githubusercontent.com/52022280/234547114-2b7c8421-2b67-4242-b872-6c56ee88ed35.png"/>
+<img align="right" width="500" src="https://user-images.githubusercontent.com/52022280/234547114-2b7c8421-2b67-4242-b872-6c56ee88ed35.png"/>
