@@ -5,63 +5,32 @@
 Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server will only result in you getting muted.
 
 
-<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/f04edee3-cd4e-48cf-8336-acefd65efa0e.png"/>
-
 
 ### MongoDB 
 
 1. Follow any guide online to get a Mongo database online and get the connection URI, the fastest way is through [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register) which offers a free tier.
 2. If not using Atlas make sure your database has ReplicaSet enabled. 
 
+<br clear="right"/>
+
+<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/355b0edc-2488-4c99-b048-64915dd6a6be"/>
+<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/0da2f17b-9eb0-4883-8d66-a24707f6ac3a"/>
+
 ### Deno Deploy
 
 1. Fork this repo
 2. Go to <https://dash.deno.com>
 3. Click New Project
-4. From "Deploy from GitHub repository" Select your fork of Fable
-5. Select the "main" branch then select "Build step with github actions"
-6. **Click "Add Build Step" but then please ignore the big blue button that says edit in github**
-7. Go to settings and add the following env vars
+4. Select your fork of Fable
+6. Go down to `Entrypoint` and select `src/interactions.ts`
+7. Click Deploy Project
+8. Wait for it to finish.
+9. Click `Add environmental variables` and then add the following:
 * `APP_ID` is your discord app id (required)
 * `PUBLIC_KEY` is your discord app public key (required)
 * `MONGO_URI` a MongoDB connection URI  (required)
-8. This time, click the blue button that says save.
 
 <br clear="right"/>
-
-### GitHub actions
-
-1. On your fork
-2. Go to **Settings** -> **Secrets** -> **Actions**
-3. Fill in the following variables
-
-<img align="right" width="700" src="https://github.com/ker0olos/fable/assets/52022280/1acf0299-42eb-418a-ab41-b3a6888ddcbf"/>
-
-* `APP_ID` is your discord app id (required)
-* `BOT_TOKEN` is your discord bot token (required)
-* `MONGO_URI` your mongodb connection uri again (required)
-
-<br clear="right"/>
-<br/>
-
-<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/35648dcf-8236-4753-9a1c-a30d60006f33"/>
-
-4. Go to the "Actions" tab and confirm running workflows
-
-
-<br clear="right"/>
-<br/>
-
-### Deploy
-<img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/5f7e7499-7cd3-4ace-8cff-f7a4788fc0e0"/>
-
-- Go back to your Github fork
-- Navigate to `.github/workflows/deploy.yml` click the edit button then scroll down until you find `${{ secrets.DENO_ID }}`
-- Replace it with your Deno ID (e.g. "self-fabled" in the first image)
-- Click commit to save the changes
-
-<br clear="right"/>
-<br/>
 
 ### Last Step
 
