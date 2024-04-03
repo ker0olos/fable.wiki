@@ -11,14 +11,12 @@ Our team does not provide support about self-hosting and won't help you setup se
 1. Follow any guide online to get a Mongo database online and get the connection URI, the fastest way is through [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register) which offers a free tier.
 2. If not using Atlas make sure your database has ReplicaSet enabled. 
 
-<br clear="right"/>
-
 <img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/355b0edc-2488-4c99-b048-64915dd6a6be"/>
 <img align="right" width="400" src="https://github.com/ker0olos/fable/assets/52022280/0da2f17b-9eb0-4883-8d66-a24707f6ac3a"/>
 
 ### Deno Deploy
 
-1. Fork this repo
+1. Fork this repo   
 2. Go to <https://dash.deno.com>
 3. Click New Project
 4. Select your fork of Fable
