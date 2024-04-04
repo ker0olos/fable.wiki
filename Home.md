@@ -29,7 +29,7 @@ If you're interested in joining the community and helping us make a better Fable
 
 ### Getting Setup
 
-> You will need all [Nodejs](https://nodejs.org/en), [Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno) installed.
+> You will need [Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno) installed.
 
 ### Fork this repo
 
