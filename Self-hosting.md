@@ -8,7 +8,7 @@ Our team does not provide support about self-hosting and won't help you setup se
 
 ### MongoDB 
 
-1. Follow any guide online to get a Mongo database online and get the connection URI, the fastest way is through [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register) which offers a free tier.
+1. Follow any guide online to get a Mongo database online and get the connection URI, the fastest way is through [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register) which offers a free tier.  
 1b. If not using Atlas make sure your database has ReplicaSet enabled.  
 2. Get and store your MongoDB connection URI for the next step.  
 
