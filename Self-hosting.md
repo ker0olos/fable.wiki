@@ -3,8 +3,8 @@
 > **You don't need to self-host Fable to use it!**  
 
 > [!IMPORTANT]  
-> We are going to be replacing AniList soon with our own animanga database.
-> Which won't be available for public! Please be aware before updating. 
+> If you want a database full of anime/manage characters.  
+> Use `the-anilist-branch` branch instead of `main`
 
 Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server will only result in you getting muted.
 
