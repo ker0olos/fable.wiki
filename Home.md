@@ -13,7 +13,7 @@
 **Useful Documentations**
 
 - [Self-hosting](https://github.com/ker0olos/fable/wiki/Self-hosting)
-- [Installing Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno)
+- [Installing Deno](https://github.com/denoland/deno_install)
 
 # Getting Involved
 
@@ -29,7 +29,7 @@ If you're interested in joining the community and helping us make a better Fable
 
 ### Getting Setup
 
-> You will need [Deno](https://github.com/ker0olos/fable/wiki/Installing-Deno), and Nodejs installed.
+> You will need [Deno](https://github.com/denoland/deno_install), and Nodejs installed.
 
 ### Fork this repo
 
