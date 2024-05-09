@@ -39,6 +39,7 @@ Our team does not provide support about self-hosting and won't help you setup se
 
 - Go do your discord developers portal
 - Put the deno deploy URL (https://deno_id.deno.dev) into the "INTERACTIONS ENDPOINT URL" box
+  - replace `deno_id` with your actual id/url from the deno deploy dashboard.
 
 That's it, Your instance of Fable should be working.
 
