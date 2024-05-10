@@ -16,7 +16,7 @@ Our team does not provide support about self-hosting and won't help you setup se
 2. If not using Atlas make sure your database has ReplicaSet enabled.  
 3. Get and store your MongoDB connection URI for the next step.  
 
-<img align="right" width="300" src="https://github.com/ker0olos/fable/assets/52022280/355b0edc-2488-4c99-b048-64915dd6a6be"/>
+<img align="right" width="300" src="https://github.com/ker0olos/fable/assets/52022280/715d56eb-d4c9-4fa6-8fc9-fb369205ca98"/>
 <img align="right" width="300" src="https://github.com/ker0olos/fable/assets/52022280/0da2f17b-9eb0-4883-8d66-a24707f6ac3a"/>
 
 ### Deno Deploy
@@ -25,13 +25,16 @@ Our team does not provide support about self-hosting and won't help you setup se
 2. Go to <https://dash.deno.com>
 3. Click New Project
 4. Select your fork of Fable
-6. Go down to `Entrypoint` and select `src/interactions.ts`
-7. Click Deploy Project
-8. Wait for it to finish.
-9. Click `Add environmental variables` and then add the following:
+6. Go down to `Build step` and paste `deno task discord`
+7. Go down to `Entrypoint` and select `src/interactions.ts`
+8. Click Deploy Project
+9. Wait for it to finish.
+10. Click `Add environmental variables` and then add the following:
 * `APP_ID` is your discord app id (required)
 * `PUBLIC_KEY` is your discord app public key (required)
+* `BOT_TOKEN` is your discord app bot token (required)
 * `MONGO_URI` a MongoDB connection URI  (required)
+
 
 <br clear="right"/>
 
