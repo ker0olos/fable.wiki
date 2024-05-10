@@ -36,8 +36,8 @@ Our team does not provide support about self-hosting and won't help you setup se
 * `MONGO_URI` a MongoDB connection URI  (required)
 
 > [!WARNING]
-> If the app commands don't appear when you type `/`
-> You might need to also add `APP_ID` and `BOT_TOKEN` to github actions secrets and then re-deploy the project from the deno dashboard.
+> If the app commands don't appear when you type `/`  
+> You might need to also add the env vars `APP_ID` and `BOT_TOKEN` to github actions secrets and then re-deploy the project from the deno dashboard.
 
 
 > [!IMPORTANT]
