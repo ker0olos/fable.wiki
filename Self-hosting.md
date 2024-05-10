@@ -17,7 +17,7 @@ Our team does not provide support about self-hosting and won't help you setup se
 3. Get and store your MongoDB connection URI for the next step.  
 
 <img align="right" width="300" src="https://github.com/ker0olos/fable/assets/52022280/355b0edc-2488-4c99-b048-64915dd6a6be"/>
-<img align="right" width="300" src="https://github.com/ker0olos/fable/assets/52022280/0da2f17b-9eb0-4883-8d66-a24707f6ac3a"/>
+<img align="right" width="300" src="https://github.com/ker0olos/fable/assets/52022280/99e26159-b345-4f39-877d-d65a599e64c9"/>
 
 ### Deno Deploy
 
