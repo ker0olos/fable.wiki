@@ -40,6 +40,10 @@ Our team does not provide support about self-hosting and won't help you setup se
 > You might need to also add `APP_ID` and `BOT_TOKEN` to github actions secrets and then re-deploy the project from the deno dashboard.
 
 
+> [!IMPORTANT]
+> If you are planning to use community packs on your new self-host of Fable
+> You will also have to fork and setup [fable-community/packs](https://github.com/fable-community/packs)
+
 <br clear="right"/>
 
 ### Last Step
