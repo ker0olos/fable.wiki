@@ -35,6 +35,10 @@ Our team does not provide support about self-hosting and won't help you setup se
 * `BOT_TOKEN` is your discord app bot token (required)
 * `MONGO_URI` a MongoDB connection URI  (required)
 
+> [!WARNING]
+> If the app commands don't appear when you type `/`
+> You might need to also add `APP_ID` and `BOT_TOKEN` to github actions secrets and then re-deploy the project from the deno dashboard.
+
 
 <br clear="right"/>
 
