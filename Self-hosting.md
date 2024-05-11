@@ -6,7 +6,7 @@
 > If you want a database full of anime/manage characters.  
 > Use `the-anilist-branch` branch instead of `main`
 
-Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server will only result in you getting muted.
+Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server is only allowed if you find an issue or something missing from this wiki, please read carefully.
 
 
 
