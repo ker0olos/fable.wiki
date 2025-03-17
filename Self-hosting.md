@@ -10,7 +10,8 @@
 > [!NOTE]  
 > Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server is only allowed if you find an issue or something missing from this wiki, please read carefully.
 
-
+> [!IMPORTANT]
+> Fable will be migrating soon to nodejs and prisma with postgres
 
 ### MongoDB 
 
