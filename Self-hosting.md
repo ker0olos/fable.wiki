@@ -1,10 +1,10 @@
 > [!IMPORTANT]  
-> _You can invite our [official verfied bot](https://fable.deno.dev/invite) to your server for free._   
+> _You can invite our [official verified bot](https://fable.deno.dev/invite) to your server for free._   
 > **You don't need to self-host Fable to use it!**  
 
 > [!IMPORTANT]  
-> If you want a database full of anime/manage characters.  
-> Use `the-anilist-branch` branch instead of `main`
+> Your version of Fable will be empty  and won't have any packs or access to our official/community packs registry.
+
 
 Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server is only allowed if you find an issue or something missing from this wiki, please read carefully.
 
