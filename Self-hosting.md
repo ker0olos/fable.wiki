@@ -6,7 +6,8 @@
 > Your version of Fable will be empty  and won't have any packs or access to our official/community packs registry.
 
 
-Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server is only allowed if you find an issue or something missing from this wiki, please read carefully.
+> [!IMPORTANT]  
+> Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server is only allowed if you find an issue or something missing from this wiki, please read carefully.
 
 
 
