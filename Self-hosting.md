@@ -3,14 +3,14 @@
 > _You can invite our [official verified bot](https://fable.deno.dev/invite) to your server for free._   
 
 
-> [!IMPORTANT]  
-> Your version of Fable will be empty  and won't have any packs or access to our official/community packs registry.
-
 
 > [!NOTE]  
 > Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server is only allowed if you find an issue or something missing from this wiki, please read carefully.
 
 
+
+> [!IMPORTANT]  
+> Your version of Fable will be empty  and won't have any packs or access to our official/community packs registry.
 
 ### MongoDB 
 
