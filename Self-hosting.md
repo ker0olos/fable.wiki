@@ -10,7 +10,7 @@
 
 
 > [!IMPORTANT]  
-> Your version of Fable will be empty  and won't have any packs or access to our official/community packs registry.
+> Your version of Fable will be empty  and won't have any packs or access to our official/community packs registry (for cost related reasons).
 
 ### MongoDB 
 
