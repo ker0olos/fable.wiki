@@ -3,7 +3,7 @@
 > _You can invite our [official verified bot](https://fable.deno.dev/invite) to your server for free._   
 
 
-> [!NOTE]  
+> [!IMPORTANT]  
 > Your version of Fable will be empty  and won't have any packs or access to our official/community packs registry.
 
 
