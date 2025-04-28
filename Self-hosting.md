@@ -14,8 +14,9 @@
 
 ### MongoDB 
 
-1. Follow any guide online to get a Mongo database online and get the connection URI, the fastest way is through [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register) which offers a free tier.  
-2. If not using Atlas make sure your database has ReplicaSet enabled.  
+1. Follow any guide online to get a Mongo database online and get the connection URI, the recommended way is through [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register) which offers a free tier.  
+2. If not using Atlas make sure your database has ReplicaSet enabled.
+3. It also must support search indexes `$search`
 3. Get and store your MongoDB connection URI for the next step.  
 
 <img align="right" width="300" src="https://github.com/ker0olos/fable/assets/52022280/715d56eb-d4c9-4fa6-8fc9-fb369205ca98"/>
