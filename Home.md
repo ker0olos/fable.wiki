@@ -19,8 +19,7 @@
 
 If you're interested in joining the community and helping us make a better Fable, there are two ways to go:
 
-- [Dontate (Github)](https://github.com/sponsors/ker0olos)
-- [Dontate (Ko-fi)](https://ko-fi.com/ker0olos)
+- [Donate (Github)](https://github.com/sponsors/ker0olos)
 - [Contributing with Code](#contributing-with-code)
 
 ## Contributing with Code
@@ -46,13 +45,13 @@ And also don't forget also to fetch the git submodules
 Run and follow the script instructions 
 
 ```sh
-deno run -A setup.ts
-deno task dev
+npm install
+npm run dev
 ```
 
 ### Stack
 
-- Deno (Runtime)
+- Node.js & Deno (Runtime)
 - Deno Deploy (Production)
 - MongoDB (Database)  
 
