@@ -12,6 +12,11 @@
 > [!IMPORTANT]  
 > Your version of Fable will be empty  and won't have any packs or access to our official/community packs registry (for cost related reasons).
 
+
+> [!NOTE]  
+> This guide is sightly outdated, and will be updated soon, in the meanwhile our discord is open to answer any questions. 
+
+
 ### MongoDB 
 
 1. Follow any guide online to get a Mongo database online and get the connection URI, the recommended way is through [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register) which offers a free tier.  
