@@ -22,9 +22,6 @@ If you're interested in joining the community and helping us make a better Fable
 - [Donate (Github)](https://github.com/sponsors/ker0olos)
 - [Contributing with Code](#contributing-with-code)
 
-## Contributing with Code
-
-<a href='https://codespaces.new/ker0olos/fable?quickstart=1'><img src='https://github.com/codespaces/badge.svg' alt='Open in GitHub Codespaces'></a>
 
 ### Getting Setup
 
