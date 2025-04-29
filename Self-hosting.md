@@ -28,8 +28,7 @@
 2. Go to <https://dash.deno.com>
 3. Click New Project
 4. Select your fork of Fable
-6. Go down to `Build step` and paste `deno task discord`
-7. Go down to `Entrypoint` and select `src/interactions.ts`
+7. Go down to `Entrypoint` and select `src/deno.ts`
 8. Click Deploy Project
 9. Wait for it to finish.
 10. Click `Add environmental variables` and then add the following:
