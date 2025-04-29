@@ -5,7 +5,7 @@
 
 
 > [!NOTE]  
-> ~~Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server is only allowed if you find an issue or something missing from this wiki, please read carefully.~~
+> ~~Our team does not provide support about self-hosting and won't help you setup self-hosted instances, asking for help in the discord server is only allowed if you find an issue or something missing from this wiki, please read carefully.~~  
 > While we still use Deno Deploy and MongoDB, this guide is sightly outdated, and will be updated soon, in the meanwhile our discord is open to answer any questions. 
 
 
